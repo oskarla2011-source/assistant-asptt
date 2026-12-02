@@ -1,0 +1,1637 @@
+[
+  {
+    "id": "faq_bonjour",
+    "type": "faq",
+    "question": "Bonjour, que peux-tu m’expliquer sur l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "bonjour",
+      "salut",
+      "hello",
+      "bonsoir",
+      "coucou",
+      "qui es-tu",
+      "que peux-tu faire"
+    ],
+    "keywords": [
+      "bonjour",
+      "salut",
+      "aide",
+      "assistant",
+      "asptt",
+      "rugby"
+    ],
+    "answer": "Bonjour ! 🏉 Je peux t’aider à découvrir l’ASPTT Grand Paris Rugby, ses activités, les catégories jeunes, le Rugby à 5, les lieux d’entraînement, les horaires publiés et les contacts du club. Tu cherches des informations pour toi ou pour un enfant ?",
+    "source": "https://aspttgrandparis.ffr.fr/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_presentation",
+    "type": "faq",
+    "question": "Qu’est-ce que l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "Présente-moi le club",
+      "C’est quoi l’ASPTT Grand Paris Rugby ?",
+      "Qui êtes-vous ?",
+      "Que propose le club ?"
+    ],
+    "keywords": [
+      "présentation",
+      "club",
+      "asptt grand paris",
+      "rugby",
+      "activité"
+    ],
+    "answer": "L’ASPTT Grand Paris Rugby est un club de rugby parisien affilié à la Fédération Française de Rugby. Les informations publiques présentent notamment une école de rugby pour les jeunes, des équipes cadets et juniors, ainsi que du Rugby à 5. Le club met en avant des valeurs de convivialité, d’entraide, de collectif, de partage et d’intégration.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_activites",
+    "type": "faq",
+    "question": "Quelles activités rugby propose le club ?",
+    "aliases": [
+      "Quels types de rugby peut-on pratiquer ?",
+      "Vous faites du rugby à XV ?",
+      "Vous proposez du rugby à 5 ?",
+      "Quelles sont les sections ?"
+    ],
+    "keywords": [
+      "activités",
+      "rugby à xv",
+      "rugby à 5",
+      "école de rugby",
+      "cadets",
+      "juniors",
+      "loisir"
+    ],
+    "answer": "Les pages publiques distinguent l’école de rugby, les catégories cadets et juniors, ainsi que le Rugby à 5. Une autre page ASPTT présente également une activité de rugby Corpo Senior FFSE, mais les informations de cette page sont anciennes : il faut vérifier auprès du club si cette section et ses modalités sont toujours actives.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_ecole_age",
+    "type": "faq",
+    "question": "À partir de quel âge un enfant peut-il commencer le rugby ?",
+    "aliases": [
+      "Quel âge pour inscrire mon enfant ?",
+      "L’école de rugby accueille les enfants de quel âge ?",
+      "Mon enfant a 4 ans, peut-il venir ?",
+      "C’est à partir de 5 ans ?"
+    ],
+    "keywords": [
+      "âge",
+      "enfant",
+      "école de rugby",
+      "baby rugby",
+      "4 ans",
+      "débuter"
+    ],
+    "answer": "La page d’activité ASPTT consultée présente une école de rugby mixte pour les enfants de 4 à 14 ans. Pour la saison FFR 2026–2027, le cadre fédéral distingue notamment M5 (baby rugby, à partir de 3 ans révolus au moment de la demande de licence), M6 (premiers pas), M8, M10, M12 et M14 pour les garçons, ainsi que les catégories féminines correspondantes jusqu’à M15. Cela décrit les classes d’âge fédérales, pas la disponibilité de chaque équipe à l’ASPTT : demande au club de confirmer l’accueil dans la catégorie de ton enfant.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://api.www.ffr.fr/wp-content/uploads/2026/04/rg-2026-27-titre-ii.pdf",
+    "source_kind": "official_club_page_and_ffr_2026_2027_regulations",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified_with_season_caveat"
+  },
+  {
+    "id": "faq_mixte",
+    "type": "faq",
+    "question": "L’école de rugby est-elle mixte ?",
+    "aliases": [
+      "Les filles peuvent-elles jouer ?",
+      "Est-ce ouvert aux filles ?",
+      "Y a-t-il des équipes féminines ?",
+      "Ma fille peut-elle s’inscrire ?"
+    ],
+    "keywords": [
+      "mixte",
+      "filles",
+      "féminin",
+      "garçons",
+      "école de rugby"
+    ],
+    "answer": "La page ASPTT indique que l’école de rugby est mixte. Elle mentionne un accueil des enfants de 4 à 14 ans, avec une indication jusqu’à 15 ans pour les filles sur cette page. Pour les catégories et équipes féminines disponibles cette saison, le plus fiable est de demander confirmation au club.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_categorie",
+    "type": "faq",
+    "question": "Comment savoir dans quelle catégorie inscrire mon enfant ?",
+    "aliases": [
+      "Quelle catégorie pour mon enfant ?",
+      "M6 M8 M10 M12 M14, comment choisir ?",
+      "Mon fils a 10 ans, quelle équipe ?",
+      "Mon enfant est né en 2014, où joue-t-il ?"
+    ],
+    "keywords": [
+      "catégorie",
+      "m6",
+      "m8",
+      "m10",
+      "m12",
+      "m14",
+      "année naissance",
+      "âge"
+    ],
+    "answer": "Les appellations fédérales évoluent selon la saison et diffèrent selon les classes d’âge. Pour 2026–2027, le règlement FFR prévoit notamment les catégories M5 (baby rugby), M6 (premiers pas), M8, M10, M12 et M14 pour les garçons, avec des catégories féminines adaptées jusqu’à M15. La page d’activité de l’ASPTT affiche encore des informations de catégories qui ne sont pas toutes actualisées. Donne au club l’année de naissance de l’enfant : il pourra confirmer la catégorie applicable et l’équipe réellement ouverte.",
+    "source": "https://api.www.ffr.fr/wp-content/uploads/2026/04/rg-2026-27-titre-ii.pdf ; https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_ffr_2026_2027_regulations_and_club_page",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified_with_season_caveat"
+  },
+  {
+    "id": "faq_m6",
+    "type": "faq",
+    "question": "Quelles sont les informations pour les Jeunes-pousses (M6) ?",
+    "aliases": [
+      "Horaires M6",
+      "Entraînement des moins de 6 ans",
+      "Quand s’entraînent les petits ?"
+    ],
+    "keywords": [
+      "m6",
+      "jeunes pousses",
+      "moins de 6",
+      "horaires enfants"
+    ],
+    "answer": "La page d’activité ASPTT affiche, à titre indicatif, des entraînements M6 le mercredi de 14 h 30 à 15 h 30 et le samedi de 14 h à 15 h, au Stade Jules Ladoumègue. Attention : les années de naissance mentionnées sur cette même page sont anciennes. Confirme les horaires et l’âge d’admission pour la saison 2026–2027 avant de venir.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_m8",
+    "type": "faq",
+    "question": "Quels sont les horaires des Mini-poussins (M8) ?",
+    "aliases": [
+      "Horaires M8",
+      "Entraînement des moins de 8 ans",
+      "Quand s’entraînent les mini-poussins ?"
+    ],
+    "keywords": [
+      "m8",
+      "mini poussins",
+      "moins de 8",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT affiche, à titre indicatif, le mercredi de 14 h 30 à 15 h 30 et le samedi de 14 h à 15 h au Stade Jules Ladoumègue. Ces créneaux ne sont pas confirmés pour 2026–2027 : contacte le club avant de te déplacer.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_m10",
+    "type": "faq",
+    "question": "Quels sont les horaires des Poussins (M10) ?",
+    "aliases": [
+      "Horaires M10",
+      "Entraînement des moins de 10 ans"
+    ],
+    "keywords": [
+      "m10",
+      "poussins",
+      "moins de 10",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT affiche, à titre indicatif, le mercredi de 14 h 30 à 16 h et le samedi de 14 h à 15 h 30 au Stade Jules Ladoumègue. La page comporte des années de naissance anciennes : demande au club les horaires confirmés pour la saison 2026–2027.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_m12",
+    "type": "faq",
+    "question": "Quels sont les horaires des Benjamins (M12) ?",
+    "aliases": [
+      "Horaires M12",
+      "Entraînement des moins de 12 ans"
+    ],
+    "keywords": [
+      "m12",
+      "benjamins",
+      "moins de 12",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT affiche, à titre indicatif, le mercredi de 16 h à 17 h 30 et le samedi de 15 h à 16 h 30 au Stade Jules Ladoumègue. Les données de catégories de cette page ne semblent pas actualisées pour 2026–2027 : confirme les créneaux auprès du club avant de venir.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_m14",
+    "type": "faq",
+    "question": "Quels sont les horaires des Minimes (M14) ?",
+    "aliases": [
+      "Horaires M14",
+      "Entraînement des moins de 14 ans",
+      "Quand jouent les minimes ?"
+    ],
+    "keywords": [
+      "m14",
+      "minimes",
+      "moins de 14",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT affiche, à titre indicatif, le mercredi de 17 h 30 à 19 h, le jeudi de 18 h 30 à 19 h 30 et le samedi de 15 h 30 à 17 h au Stade Jules Ladoumègue. Attention : la page associe encore les M14 aux années 2008–2009, ce qui ne correspond pas à la catégorie M14 de la saison 2026–2027. Ces horaires doivent donc impérativement être reconfirmés.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_cadets",
+    "type": "faq",
+    "question": "Quels sont les horaires des Cadets ?",
+    "aliases": [
+      "Entraînements cadets",
+      "À quelle heure s’entraînent les M16 ?",
+      "Quels jours pour les cadets ?"
+    ],
+    "keywords": [
+      "cadets",
+      "m16",
+      "entraînement",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT indique des entraînements Cadets le mardi, mercredi et vendredi de 18 h à 19 h 30. Elle ne précise pas clairement, dans le texte consulté, la saison à laquelle ces créneaux s’appliquent. Confirme le lieu et les horaires 2026–2027 avec le club avant de te déplacer.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_juniors",
+    "type": "faq",
+    "question": "Où et quand s’entraînent les Juniors ?",
+    "aliases": [
+      "Horaires juniors",
+      "Entraînement M19",
+      "Où jouent les juniors ?"
+    ],
+    "keywords": [
+      "juniors",
+      "m19",
+      "stade de la motte",
+      "bobigny",
+      "horaires"
+    ],
+    "answer": "La page d’activité ASPTT indique des entraînements Juniors le mardi, jeudi et vendredi de 18 h 30 à 20 h. Elle situe les Juniors au Stade de la Motte, rue Romain Rolland à 93000 Bobigny. Les horaires doivent être confirmés pour la saison 2026–2027 avant le déplacement.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_r5",
+    "type": "faq",
+    "question": "Qu’est-ce que le Rugby à 5 ?",
+    "aliases": [
+      "C’est quoi le rugby à 5 ?",
+      "Le rugby à 5 est-il sans contact ?",
+      "Je veux faire du rugby sans plaquage",
+      "Rugby loisir sans contact"
+    ],
+    "keywords": [
+      "rugby à 5",
+      "r5",
+      "sans contact",
+      "loisir",
+      "adultes"
+    ],
+    "answer": "La brochure du club présente le Rugby à 5 comme une pratique adulte sans contact, adaptée aux personnes qui souhaitent découvrir ou retrouver le rugby à leur rythme et dans une ambiance conviviale. Les règles et modalités exactes de la section sont à confirmer auprès du club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_r5_horaires",
+    "type": "faq",
+    "question": "Quels sont les horaires du Rugby à 5 ?",
+    "aliases": [
+      "Quand s’entraîne le rugby à 5 ?",
+      "Horaires R5",
+      "Rugby sans contact quels jours ?"
+    ],
+    "keywords": [
+      "rugby à 5",
+      "r5",
+      "horaires",
+      "mercredi",
+      "jeudi"
+    ],
+    "answer": "La page d’activité ASPTT affiche pour le Rugby à 5 le mercredi de 18 h à 19 h et le jeudi de 19 h à 20 h 30. La saison de référence n’est pas clairement indiquée sur cette page : vérifie les créneaux actuels auprès du club avant de venir.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_r5_prix",
+    "type": "faq",
+    "question": "Combien coûte le Rugby à 5 ?",
+    "aliases": [
+      "Prix R5",
+      "Tarif rugby à 5",
+      "Combien pour le rugby sans contact ?"
+    ],
+    "keywords": [
+      "tarif",
+      "prix",
+      "rugby à 5",
+      "150 euros"
+    ],
+    "answer": "La page d’activité ASPTT affiche un tarif de 150 € par an pour le Rugby à 5, mais ne précise pas clairement la saison tarifaire. Ne considère pas ce montant comme confirmé pour 2026–2027 : demande le tarif actuel au club.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_prix_jeunes",
+    "type": "faq",
+    "question": "Quel est le prix de l’école de rugby ?",
+    "aliases": [
+      "Combien coûte la licence enfant ?",
+      "Tarif école de rugby",
+      "Prix cadets juniors",
+      "Quel est le tarif annuel ?"
+    ],
+    "keywords": [
+      "tarif",
+      "prix",
+      "licence",
+      "école de rugby",
+      "cadets",
+      "juniors",
+      "270 euros"
+    ],
+    "answer": "La page d’activité ASPTT affiche 270 € par an pour l’école de rugby, les Cadets et les Juniors. La saison tarifaire n’est pas clairement indiquée et la page contient des informations de catégories anciennes. Il faut donc demander confirmation du tarif 2026–2027 au club avant de s’inscrire.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_prix",
+    "type": "faq",
+    "question": "Quels sont les tarifs du club ?",
+    "aliases": [
+      "Combien coûte l’inscription ?",
+      "Quel est le prix pour jouer ?",
+      "Tarifs ASPTT rugby",
+      "Prix licence rugby"
+    ],
+    "keywords": [
+      "tarif",
+      "prix",
+      "coût",
+      "inscription",
+      "270",
+      "150"
+    ],
+    "answer": "La page d’activité ASPTT affiche 270 €/an pour l’école de rugby, les Cadets et les Juniors, et 150 €/an pour le Rugby à 5. Aucune saison tarifaire n’est clairement indiquée. Ces montants sont donc des tarifs publiés en ligne à titre indicatif, pas une confirmation des tarifs 2026–2027. Le club doit valider le montant actuel.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_lieu_edr",
+    "type": "faq",
+    "question": "Où se déroulent les entraînements de l’école de rugby ?",
+    "aliases": [
+      "Adresse du terrain des enfants",
+      "Où est le Stade Jules Ladoumègue ?",
+      "Lieu école de rugby",
+      "Où se passe le rugby à 5 ?"
+    ],
+    "keywords": [
+      "adresse",
+      "stade jules ladoumègue",
+      "paris 19",
+      "route des petits ponts",
+      "école",
+      "rugby à 5"
+    ],
+    "answer": "La page ASPTT indique le Stade Jules Ladoumègue, 37/39 route des Petits Ponts, 75019 Paris, pour l’école de rugby et le Rugby à 5. Elle mentionne le métro 5 (Porte de Pantin ou Hoche) et le tram T3B (arrêt Delphine Seyrig).",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_lieu_juniors",
+    "type": "faq",
+    "question": "Où se trouve le Stade de la Motte pour les Juniors ?",
+    "aliases": [
+      "Adresse des juniors",
+      "Où s’entraînent les juniors à Bobigny ?",
+      "Stade de la Motte adresse"
+    ],
+    "keywords": [
+      "stade de la motte",
+      "juniors",
+      "bobigny",
+      "rue romain rolland"
+    ],
+    "answer": "La page ASPTT indique le Stade de la Motte, rue Romain Rolland, 93000 Bobigny, pour les Juniors. Elle indique un accès par le métro 5 (Bobigny–Pablo Picasso) ou le métro 7 (Fort d’Aubervilliers). Vérifie que le lieu est toujours celui de ton équipe avant de partir.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_acces",
+    "type": "faq",
+    "question": "Comment aller au Stade Jules Ladoumègue en transports ?",
+    "aliases": [
+      "Métro stade Ladoumègue",
+      "Transports en commun pour le club",
+      "Arrêt de tram le plus proche",
+      "Comment aller à l’entraînement ?"
+    ],
+    "keywords": [
+      "métro",
+      "tram",
+      "transport",
+      "hoche",
+      "porte de pantin",
+      "delphine seyrig",
+      "stade"
+    ],
+    "answer": "La page ASPTT indique le métro ligne 5, stations Porte de Pantin ou Hoche, et le tram T3B, arrêt Delphine Seyrig, pour rejoindre le Stade Jules Ladoumègue, 37/39 route des Petits Ponts, Paris 19e.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_matchs_domicile",
+    "type": "faq",
+    "question": "Où se jouent les matchs à domicile ?",
+    "aliases": [
+      "Lieu des matchs",
+      "Où sont les rencontres à domicile ?"
+    ],
+    "keywords": [
+      "matchs",
+      "domicile",
+      "stade jules ladoumègue",
+      "terrain"
+    ],
+    "answer": "La brochure 2023 du club indique que les entraînements et les rencontres à domicile ont lieu au Stade Jules Ladoumègue, 37–39 route des Petits Ponts, 75019 Paris. Pour une rencontre précise, vérifie le lieu et l’horaire sur les informations d’équipe ou auprès du club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_inscription",
+    "type": "faq",
+    "question": "Comment s’inscrire à l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "Je veux prendre une licence",
+      "Comment rejoindre le club ?",
+      "Où remplir le formulaire d’inscription ?",
+      "Je souhaite inscrire mon enfant"
+    ],
+    "keywords": [
+      "inscription",
+      "licence",
+      "rejoindre",
+      "formulaire",
+      "adhésion"
+    ],
+    "answer": "Les pages publiques consultées ne donnent pas une procédure complète d’inscription ni la liste des documents à fournir. Le plus simple est de contacter le club en indiquant l’âge ou l’année de naissance du joueur, la pratique souhaitée (école de rugby, compétition, Rugby à 5) et la saison recherchée. Le club pourra confirmer la catégorie, les places disponibles, les documents et le tarif.",
+    "source": "https://aspttgrandparis.ffr.fr/ ; https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_essai",
+    "type": "faq",
+    "question": "Peut-on faire un essai avant de s’inscrire ?",
+    "aliases": [
+      "Séance d’essai gratuite",
+      "Je peux venir tester ?",
+      "Est-ce possible de faire un entraînement découverte ?"
+    ],
+    "keywords": [
+      "essai",
+      "séance découverte",
+      "tester",
+      "premier entraînement"
+    ],
+    "answer": "Les sources publiques consultées ne précisent pas les modalités d’une séance d’essai, ni si elle est gratuite ou sur rendez-vous. Contacte le club avant de venir pour demander si une séance découverte est possible et quel entraînement correspond à l’âge du joueur.",
+    "source": "https://aspttgrandparis.ffr.fr/ ; https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_debutant",
+    "type": "faq",
+    "question": "Faut-il avoir déjà joué au rugby pour rejoindre le club ?",
+    "aliases": [
+      "Je suis débutant, puis-je m’inscrire ?",
+      "Mon enfant n’a jamais joué",
+      "On peut commencer le rugby sans expérience ?"
+    ],
+    "keywords": [
+      "débutant",
+      "jamais joué",
+      "débuter",
+      "commencer"
+    ],
+    "answer": "Les pages publiques mettent en avant l’école de rugby et le Rugby à 5 comme pratiques de découverte, mais elles ne précisent pas les conditions d’accueil des débutants dans chaque catégorie cette saison. Contacte le club en expliquant ton âge et ton expérience pour être orienté vers la bonne équipe.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_adulte",
+    "type": "faq",
+    "question": "Est-ce que le club accueille les adultes ?",
+    "aliases": [
+      "Je suis majeur, puis-je jouer ?",
+      "Vous avez une équipe adulte ?",
+      "Je cherche un club de rugby pour adulte"
+    ],
+    "keywords": [
+      "adulte",
+      "senior",
+      "majeur",
+      "corpo",
+      "ffse"
+    ],
+    "answer": "Les pages ASPTT présentent une activité de Rugby à 5 destinée aux adultes et une ancienne page de Rugby Corpo Senior FFSE. La page Corpo consultée contient des informations datant de saisons passées : demande au club quelles sections adultes sont effectivement ouvertes pour 2026–2027.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_corpo",
+    "type": "faq",
+    "question": "Le club propose-t-il toujours du Rugby Corpo Senior FFSE ?",
+    "aliases": [
+      "Rugby corpo",
+      "Équipe senior FFSE",
+      "Rugby entreprise",
+      "Rugby à XV adulte loisirs"
+    ],
+    "keywords": [
+      "corpo",
+      "ffse",
+      "senior",
+      "entreprise",
+      "rugby à xv"
+    ],
+    "answer": "Une page ASPTT distincte décrit une section Rugby Corpo Senior évoluant en championnat FFSE, mais les informations publiées (horaires, prix et saison) datent de plusieurs années. Je ne peux pas confirmer que cette organisation est toujours active. Demande directement au club quelles équipes adultes recrutent actuellement.",
+    "source": "https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_seniors_matchs",
+    "type": "faq",
+    "question": "Quels sont les jours de match des seniors ?",
+    "aliases": [
+      "Quand jouent les adultes ?",
+      "Match senior samedi ?",
+      "Calendrier des matchs adultes"
+    ],
+    "keywords": [
+      "senior",
+      "match",
+      "calendrier",
+      "samedi",
+      "ffse"
+    ],
+    "answer": "Les anciennes pages de Rugby Corpo évoquent des matchs le samedi ou certains jeudis soirs, mais ces indications correspondent à des saisons passées. Aucun calendrier actuel 2026–2027 n’est confirmé dans les sources consultées. Vérifie auprès du club ou sur les canaux officiels de l’équipe.",
+    "source": "https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_contacts",
+    "type": "faq",
+    "question": "Comment contacter l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "Quel est le mail du club ?",
+      "Quel est le numéro de téléphone ?",
+      "Je veux parler au responsable",
+      "Contact école de rugby"
+    ],
+    "keywords": [
+      "contact",
+      "mail",
+      "email",
+      "téléphone",
+      "numéro",
+      "responsable"
+    ],
+    "answer": "Le pied de page du site officiel de l’ASPTT Grand Paris Rugby affiche les coordonnées suivantes : secretariatrugbygrandparis@asptt.com et 06 63 24 26 05. Pour une demande, indique la catégorie ou la pratique recherchée et l’âge ou l’année de naissance du joueur.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://www.parisrugby.fr/les-clubs-parisiens/les-clubs-de-rugby-masculins/",
+    "source_kind": "official_ffr_and_paris_rugby_committee",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified"
+  },
+  {
+    "id": "faq_email",
+    "type": "faq",
+    "question": "Quelle est l’adresse e-mail du club ?",
+    "aliases": [
+      "Mail ASPTT Rugby",
+      "Email du secrétariat",
+      "Adresse mail pour inscription"
+    ],
+    "keywords": [
+      "email",
+      "mail",
+      "adresse électronique",
+      "secretariat"
+    ],
+    "answer": "L’adresse e-mail affichée dans le pied de page du site officiel de l’ASPTT Grand Paris Rugby est secretariatrugbygrandparis@asptt.com.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://www.parisrugby.fr/les-clubs-parisiens/les-clubs-de-rugby-masculins/",
+    "source_kind": "official_ffr_and_paris_rugby_committee",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified"
+  },
+  {
+    "id": "faq_telephone",
+    "type": "faq",
+    "question": "Quel est le numéro de téléphone du club ?",
+    "aliases": [
+      "Téléphone ASPTT rugby",
+      "Numéro pour appeler le club",
+      "Je peux appeler qui ?"
+    ],
+    "keywords": [
+      "téléphone",
+      "numéro",
+      "appeler",
+      "portable"
+    ],
+    "answer": "Le numéro affiché dans le pied de page du site officiel de l’ASPTT Grand Paris Rugby est 06 63 24 26 05.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://www.parisrugby.fr/les-clubs-parisiens/les-clubs-de-rugby-masculins/",
+    "source_kind": "official_ffr_and_paris_rugby_committee",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified"
+  },
+  {
+    "id": "faq_adresse_postale",
+    "type": "faq",
+    "question": "Quelle est l’adresse administrative du club ?",
+    "aliases": [
+      "Adresse du siège",
+      "41 rue Barrault",
+      "Adresse du club sur la fiche FFR"
+    ],
+    "keywords": [
+      "41 rue barrault",
+      "adresse administrative",
+      "siège",
+      "75013"
+    ],
+    "answer": "La fiche officielle FFR Mon Club House indique 41 rue Barrault, 75013 Paris. Attention, il s’agit de l’adresse affichée sur la fiche club ; le lieu d’entraînement présenté pour l’école de rugby et le Rugby à 5 est le Stade Jules Ladoumègue, 37/39 route des Petits Ponts, 75019 Paris.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_effectifs",
+    "type": "faq",
+    "question": "Combien de licenciés compte le club ?",
+    "aliases": [
+      "Nombre de membres",
+      "Combien de joueurs à l’ASPTT ?",
+      "Effectif du club"
+    ],
+    "keywords": [
+      "licenciés",
+      "effectif",
+      "membres",
+      "joueurs"
+    ],
+    "answer": "La fiche FFR Mon Club House affiche 296 licenciés pour la saison 2024–2025. Ce chiffre est daté et ne doit pas être interprété comme l’effectif actuel de la saison 2026–2027.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_competitions",
+    "type": "faq",
+    "question": "Combien d’équipes sont engagées en compétition ?",
+    "aliases": [
+      "Nombre de compétitions FFR",
+      "Équipes en compétition"
+    ],
+    "keywords": [
+      "compétitions",
+      "équipes",
+      "championnat"
+    ],
+    "answer": "La fiche FFR consultée indique 5 compétitions, mais ne détaille pas dans le contenu accessible toutes les équipes concernées. Pour connaître les catégories et calendriers engagés cette saison, consulte les informations FFR ou demande au club.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_valeurs",
+    "type": "faq",
+    "question": "Quelles sont les valeurs du club ?",
+    "aliases": [
+      "Quelle est la philosophie du club ?",
+      "Quelles valeurs défendez-vous ?",
+      "Quelle ambiance au club ?"
+    ],
+    "keywords": [
+      "valeurs",
+      "convivialité",
+      "entraide",
+      "collectif",
+      "partage",
+      "intégration",
+      "courage"
+    ],
+    "answer": "Dans sa brochure 2023, le club cite la convivialité, l’entraide, le soutien, le collectif, le partage, l’intégration et le courage parmi les valeurs du rugby. Le document évoque aussi la mixité et des actions de découverte du rugby.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_educateurs",
+    "type": "faq",
+    "question": "Comment est encadrée l’école de rugby ?",
+    "aliases": [
+      "Combien d’éducateurs ?",
+      "L’encadrement est-il diplômé ?",
+      "Qui entraîne les enfants ?"
+    ],
+    "keywords": [
+      "éducateurs",
+      "encadrement",
+      "bénévoles",
+      "diplômes",
+      "brevet fédéral"
+    ],
+    "answer": "La brochure 2023 du club indiquait 20 éducateurs bénévoles, dont 12 titulaires d’au moins un brevet fédéral. Ces effectifs décrivent la situation présentée dans cette brochure et ne sont pas confirmés pour la saison actuelle. Pour les informations d’encadrement à jour, contacte le club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_label",
+    "type": "faq",
+    "question": "L’école de rugby est-elle labellisée par la FFR ?",
+    "aliases": [
+      "Label FFR",
+      "École de rugby labellisée ?",
+      "Le club est affilié à la Fédération ?"
+    ],
+    "keywords": [
+      "label",
+      "ffr",
+      "labellisée",
+      "école de rugby"
+    ],
+    "answer": "La brochure 2023 indique que l’école de rugby était labellisée par la Fédération Française de Rugby. La fiche du club est également présente sur la plateforme Mon Club House de la FFR. Pour confirmer le statut ou le label actuellement en vigueur, demande une confirmation au club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf ; https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_histoire",
+    "type": "faq",
+    "question": "Depuis quand existe l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "Histoire du club",
+      "Club centenaire ?",
+      "Année de création"
+    ],
+    "keywords": [
+      "histoire",
+      "création",
+      "fondation",
+      "centenaire",
+      "1911"
+    ],
+    "answer": "Une publication de la presse rugby de juin 2022 présente l’ASPTT Grand Paris comme un club fondé en 1911. La brochure du club 2023 le décrit comme un club centenaire. Pour des détails historiques, consulte les rubriques « Histoire » et « Le club » du site ASPTT.",
+    "source": "https://api.comite.ffr.fr/comitesartherugby/wp-content/uploads/sites/36/2022/06/1214-rugbymag-juin-2022-1.pdf ; https://grandparis.asptt.com/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_projets",
+    "type": "faq",
+    "question": "Quelles actions ou projets associatifs le club met-il en avant ?",
+    "aliases": [
+      "Est-ce que le club mène des actions dans les écoles ?",
+      "Quels projets éducatifs ?",
+      "Actions sociales du club"
+    ],
+    "keywords": [
+      "projets",
+      "écoles",
+      "actions sociales",
+      "mixité",
+      "quartier",
+      "sport santé"
+    ],
+    "answer": "La brochure 2023 présentait des projets de découverte du rugby dans des écoles et associations du quartier, de développement de la mixité, d’accompagnement du sport santé et de soutien à des actions locales. Il s’agit des projets décrits dans ce document 2023 ; leur état actuel n’est pas précisé.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_reseaux",
+    "type": "faq",
+    "question": "Où suivre les actualités du club ?",
+    "aliases": [
+      "Instagram du club",
+      "Page Facebook",
+      "Réseaux sociaux ASPTT Rugby"
+    ],
+    "keywords": [
+      "instagram",
+      "facebook",
+      "réseaux sociaux",
+      "actualités"
+    ],
+    "answer": "La brochure 2023 mentionne le compte Instagram @aspttgrandparisrugby et la page Facebook facebook.com/AspttRugbyParis/. Les liens et noms de comptes peuvent avoir évolué ; vérifie les liens depuis le site officiel FFR du club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_fille",
+    "type": "faq",
+    "question": "Ma fille peut-elle rejoindre le club ?",
+    "aliases": [
+      "Une fille peut-elle jouer au rugby ici ?",
+      "Rugby féminin enfant",
+      "Fille école rugby"
+    ],
+    "keywords": [
+      "fille",
+      "féminin",
+      "mixte",
+      "enfant"
+    ],
+    "answer": "La page activité ASPTT indique que l’école de rugby est mixte et mentionne un accueil jusqu’à 15 ans pour les filles. Pour savoir quelles équipes féminines ou mixtes sont ouvertes cette saison et dans quelle catégorie inscrire ta fille, contacte le club en indiquant son année de naissance.",
+    "source": "https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_tournoi",
+    "type": "faq",
+    "question": "Le club organise-t-il des tournois ?",
+    "aliases": [
+      "Y a-t-il des tournois ?",
+      "Événements et rencontres",
+      "Compétitions jeunes"
+    ],
+    "keywords": [
+      "tournoi",
+      "événement",
+      "rencontre",
+      "compétition"
+    ],
+    "answer": "La brochure 2023 évoque la participation à des tournois et des objectifs sportifs, mais les prochains événements et calendriers ne sont pas précisés dans les informations consultées. Consulte les actualités officielles ou demande les dates au club.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf ; https://aspttgrandparis.ffr.fr/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_equipement",
+    "type": "faq",
+    "question": "Quel équipement faut-il pour venir à l’entraînement ?",
+    "aliases": [
+      "Faut-il acheter des crampons ?",
+      "Quel matériel apporter ?",
+      "Tenue obligatoire rugby"
+    ],
+    "keywords": [
+      "équipement",
+      "tenue",
+      "crampons",
+      "protège dents",
+      "matériel"
+    ],
+    "answer": "Les sources publiques consultées ne donnent pas de liste d’équipement obligatoire pour les premières séances. Avant d’acheter du matériel, demande au club ce qu’il faut prévoir pour la catégorie et le type de pratique concernés.",
+    "source": "https://aspttgrandparis.ffr.fr/ ; https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_calendrier",
+    "type": "faq",
+    "question": "Quand commence et se termine la saison ?",
+    "aliases": [
+      "Dates de saison",
+      "Début des entraînements",
+      "Vacances et reprise"
+    ],
+    "keywords": [
+      "saison",
+      "calendrier",
+      "reprise",
+      "vacances",
+      "début",
+      "fin"
+    ],
+    "answer": "Les informations consultées ne donnent pas de calendrier complet pour la saison 2026–2027. Les anciennes pages de rugby Corpo parlent d’une saison de septembre à juin, mais cela ne doit pas être généralisé aux autres catégories ni considéré comme une information actuelle. Vérifie les dates de reprise auprès du club.",
+    "source": "https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_places",
+    "type": "faq",
+    "question": "Reste-t-il des places dans mon équipe ?",
+    "aliases": [
+      "Y a-t-il encore des places ?",
+      "Les inscriptions sont ouvertes ?",
+      "Vous recrutez cette année ?"
+    ],
+    "keywords": [
+      "places",
+      "disponibilité",
+      "recrutement",
+      "inscription",
+      "complet"
+    ],
+    "answer": "Je ne peux pas vérifier les places disponibles en temps réel. Le club doit confirmer les inscriptions ouvertes dans la catégorie souhaitée. Dans ton message, indique l’âge ou l’année de naissance et la pratique recherchée.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://aspttgrandparis.ffr.fr/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_contact_parent",
+    "type": "faq",
+    "question": "Je suis parent et j’ai une question avant d’inscrire mon enfant, que faire ?",
+    "aliases": [
+      "Question parent",
+      "Renseignement pour parent",
+      "Je veux parler à un éducateur"
+    ],
+    "keywords": [
+      "parent",
+      "enfant",
+      "renseignement",
+      "éducateur",
+      "inscrire"
+    ],
+    "answer": "Tu peux contacter le club à l’adresse secretariatrugbygrandparis@asptt.com ou au 06 63 24 26 05. Précise l’année de naissance de ton enfant, son expérience éventuelle et la pratique recherchée. Le club pourra confirmer la catégorie, les horaires, les disponibilités et les modalités d’inscription.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://www.parisrugby.fr/les-clubs-parisiens/les-clubs-de-rugby-masculins/",
+    "source_kind": "official_ffr_and_paris_rugby_committee",
+    "verification_date": "2026-12-02",
+    "verification_status": "verified"
+  },
+  {
+    "id": "faq_contact_joueur",
+    "type": "faq",
+    "question": "Je suis joueur adulte et je cherche une équipe, qui contacter ?",
+    "aliases": [
+      "Je suis étudiant ou salarié et je veux jouer",
+      "Je cherche un club adulte",
+      "Rejoindre une équipe senior"
+    ],
+    "keywords": [
+      "joueur adulte",
+      "équipe adulte",
+      "senior",
+      "jouer",
+      "rejoindre"
+    ],
+    "answer": "Les pages ASPTT mentionnent le Rugby à 5 pour adultes et une ancienne section Corpo Senior FFSE. Pour connaître les sections réellement ouvertes en 2026–2027, écris au secrétariat du club en précisant ton âge, ton expérience et si tu recherches du rugby à XV ou du rugby à 5.",
+    "source": "https://monclubhouse.ffr.fr/clubs/asptt-grand-paris ; https://grandparis.asptt.com/activity/rugby-federation-francaise-de-rugby/ ; https://grandparis.asptt.com/activity/rugby-a-xv/",
+    "source_kind": "official_site"
+  },
+  {
+    "id": "faq_partenaire",
+    "type": "faq",
+    "question": "Comment devenir partenaire du club ?",
+    "aliases": [
+      "Je suis une entreprise et je souhaite sponsoriser",
+      "Partenariat entreprise",
+      "Soutenir le club"
+    ],
+    "keywords": [
+      "partenaire",
+      "partenariat",
+      "sponsor",
+      "entreprise",
+      "mécénat"
+    ],
+    "answer": "La brochure 2023 comporte un livret partenaire invitant les entreprises à soutenir le rugby amateur et à associer leur image au club. Les offres et contacts partenaires actuels ne sont pas détaillés dans les informations consultées. Passe par le contact officiel du club pour demander le dossier partenaire à jour.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf ; https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_don",
+    "type": "faq",
+    "question": "Comment soutenir l’ASPTT Grand Paris Rugby ?",
+    "aliases": [
+      "Faire un don au club",
+      "Aider l’association",
+      "Soutenir les jeunes joueurs"
+    ],
+    "keywords": [
+      "don",
+      "soutenir",
+      "bénévolat",
+      "aider",
+      "association"
+    ],
+    "answer": "La brochure partenaire 2023 invite les entreprises et soutiens à accompagner le sport amateur. Les modalités actuelles de don ou de bénévolat ne sont pas précisées dans les sources consultées. Contacte le club pour connaître les besoins et les modalités à jour.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf ; https://monclubhouse.ffr.fr/clubs/asptt-grand-paris",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_rugby_sante",
+    "type": "faq",
+    "question": "Le club propose-t-il du Rugby Santé ?",
+    "aliases": [
+      "Rugby santé",
+      "Sport santé ASPTT",
+      "Pratique adaptée à la santé"
+    ],
+    "keywords": [
+      "rugby santé",
+      "sport santé",
+      "santé",
+      "activité adaptée"
+    ],
+    "answer": "La brochure 2023 mentionne un projet de sport santé et des actions menées auprès d’un hôpital et d’une association. Elle ne décrit pas une offre actuelle, ses créneaux ou ses conditions d’accès. Contacte le club pour vérifier si une activité Rugby Santé est proposée cette saison.",
+    "source": "https://api.club.ffr.fr/aspttgrandparis/wp-content/uploads/sites/1680/2023/03/copie-de-plaquette-2023-format-reduit-1.pdf",
+    "source_kind": "historical_brochure_2023"
+  },
+  {
+    "id": "faq_ffr_oval_e_compte",
+    "question": "Comment gérer son compte personnel sur Oval-e ?",
+    "aliases": [
+      "Comment modifier mon compte Oval-e ?",
+      "Comment changer mes informations personnelles sur Oval-e ?",
+      "Comment changer mon mot de passe Oval-e ?",
+      "Je n’arrive plus à me connecter à Oval-e"
+    ],
+    "keywords": [
+      "oval-e",
+      "ovale",
+      "compte",
+      "connexion",
+      "identifiant",
+      "mot de passe",
+      "profil",
+      "affiliation"
+    ],
+    "answer": "Pour accéder à ton compte personnel, utilise le lien communiqué dans l’e-mail de demande d’affiliation ou de ré-affiliation : https://www.ovale2.ffr.fr. La FAQ FFR indique que l’identifiant est le numéro d’affiliation. Le mot de passe doit comporter au minimum 10 caractères, avec majuscules, minuscules, chiffres et deux caractères spéciaux à la fin. Une fois connecté, tu peux modifier tes données personnelles en cliquant sur ton nom en haut à droite. Pour personnaliser ton mot de passe, utilise « Se connecter à mon compte », puis « Profil utilisateur ». Si le mot de passe ne fonctionne plus, utilise « Mot de passe oublié ». Certains éléments ne sont visibles qu’avec les droits adaptés.",
+    "source": "https://www.ffr.fr/faq/licence/comment-gerer-son-compte-personnel-sur-oval-e",
+    "source_kind": "official_ffr_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-gerer-son-compte-personnel-sur-oval-e",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_imprimer_licence",
+    "question": "Comment imprimer sa licence de rugby ?",
+    "aliases": [
+      "Comment imprimer ma carte de licence ?",
+      "Où récupérer ma carte de qualification ?",
+      "Qui peut imprimer une licence de rugby ?"
+    ],
+    "keywords": [
+      "imprimer",
+      "licence",
+      "carte",
+      "qualification",
+      "affilié",
+      "club",
+      "Oval-e"
+    ],
+    "answer": "La FAQ FFR précise que seuls les gestionnaires des affiliations du club ou de la ligue peuvent imprimer la carte de qualification depuis la liste des affiliés. Si tu es licencié(e), rapproche-toi de ton club. Pour un gestionnaire, la procédure indiquée est : sur la ligne de l’affilié concerné, ouvrir « Actions », puis « Imprimer carte de qualification ».",
+    "source": "https://ligueoccitanie.ffr.fr/faq/affiliation-et-licence/comment-imprimer-sa-licence-de-rugby",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-imprimer-sa-licence-de-rugby",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_obtenir_licence_numerique",
+    "question": "Comment obtenir sa licence de rugby sur Oval-e ?",
+    "aliases": [
+      "Comment avoir ma licence numérique ?",
+      "Où trouver ma carte de membre FFR ?",
+      "Comment récupérer ma carte de licence ?"
+    ],
+    "keywords": [
+      "licence",
+      "carte de membre",
+      "numérique",
+      "QR code",
+      "Oval-e",
+      "scanner"
+    ],
+    "answer": "La carte de membre est numérique. Selon la FAQ FFR, tu peux l’obtenir à partir du QR code présent sur la carte de qualification ou directement depuis la page d’accueil de ton espace affilié. Scanne le QR code avec une application dédiée ou l’appareil photo du téléphone, puis ouvre le lien généré pour afficher la carte de membre.",
+    "source": "https://www.ffr.fr/faq/affiliation-et-licence/comment-obtenir-sa-licence-de-rugby-sur-oval-e",
+    "source_kind": "official_ffr_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-obtenir-sa-licence-de-rugby-sur-oval-e",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_intranet_ovale",
+    "question": "Comment accéder à l’intranet Oval-e ?",
+    "aliases": [
+      "Comment me connecter à Oval-e ?",
+      "Quel est le lien de l’intranet FFR ?",
+      "Quel identifiant pour Oval-e ?"
+    ],
+    "keywords": [
+      "intranet",
+      "Oval-e",
+      "ovale",
+      "connexion",
+      "numéro de licence",
+      "identifiant"
+    ],
+    "answer": "La FAQ FFR indique l’adresse http://ovale2.ffr.fr pour accéder à l’intranet Oval-e. L’identifiant indiqué est le numéro de licence. Le mot de passe doit comporter au minimum 10 caractères, avec majuscules, minuscules, chiffres et deux caractères spéciaux à la fin. Évite les espaces au début ou à la fin lors d’un copier-coller. En cas de problème, utilise la fonction « Mot de passe oublié ». L’affichage et les actions disponibles dépendent des droits attribués au compte.",
+    "source": "https://www.ffr.fr/faq/licence/comment-acceder-a-lintranet-oval-e",
+    "source_kind": "official_ffr_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-acceder-a-lintranet-oval-e",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_mutation_ovale",
+    "question": "Comment gérer une mutation sur Oval-e ?",
+    "aliases": [
+      "Comment changer de club de rugby ?",
+      "Comment quitter mon club pour un autre ?",
+      "Combien de temps mon ancien club a-t-il pour répondre à une mutation ?"
+    ],
+    "keywords": [
+      "mutation",
+      "changer de club",
+      "quitter",
+      "nouveau club",
+      "Oval-e",
+      "15 jours"
+    ],
+    "answer": "Pour la saison 2026–2027, les Règlements généraux FFR indiquent que la procédure de mutation est réalisée dans Oval-e. L’association qui souhaite accueillir le joueur ou la joueuse initialise la demande ; la personne doit ensuite adresser sa démission à l’association quittée. Cette dernière dispose de 15 jours à compter de la réception de la demande pour s’y opposer. Les périodes de mutation et les éventuelles restrictions dépendent de la catégorie et de la situation : vérifie les dispositions applicables avant d’engager la démarche.",
+    "source": "https://api.www.ffr.fr/wp-content/uploads/2026/04/rg-2026-27-titre-ii.pdf",
+    "source_kind": "official_ffr_2026_2027_general_regulations",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-gerer-une-mutation-sur-oval-e",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_gerer_affiliation",
+    "question": "Comment gérer l’affiliation sur Oval-e ?",
+    "aliases": [
+      "Comment un club valide une affiliation ?",
+      "Comment suivre une demande d’affiliation ?",
+      "Qui valide le dossier de licence ?"
+    ],
+    "keywords": [
+      "affiliation",
+      "Oval-e",
+      "club",
+      "G_AFF",
+      "validation",
+      "documents"
+    ],
+    "answer": "La FAQ FFR indique que le club peut suivre le formulaire et les justificatifs dans l’onglet « Affiliation » de son tableau de bord. Après vérification, le club transmet la demande à la FFR. Le dossier est ensuite examiné par le service des affiliations de la FFR ou par la ligue régionale compétente. Une fois la demande validée, le club en est informé par e-mail. Le gestionnaire doit disposer du droit G_AFF pour effectuer cette démarche.",
+    "source": "https://liguesudpaca.ffr.fr/faq/affiliation-et-licence/comment-gerer-laffiliation-sur-oval-e",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-gerer-laffiliation-sur-oval-e",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_demande_affiliation",
+    "question": "Comment et où faire une demande d’affiliation ?",
+    "aliases": [
+      "Comment demander une licence dans un nouveau club ?",
+      "Qui doit faire la demande de licence ?",
+      "Comment obtenir un formulaire d’affiliation ?"
+    ],
+    "keywords": [
+      "demande",
+      "affiliation",
+      "licence",
+      "club",
+      "Oval-e",
+      "affiliations@ffr.fr"
+    ],
+    "answer": "La demande d’affiliation doit être initiée par le club dans lequel tu souhaites jouer ou arbitrer. Une fois la demande créée par le club, tu reçois un e-mail contenant un lien vers un formulaire à compléter. Pour les clubs, la FAQ FFR décrit une création de demande dans Oval-e, depuis l’onglet « Affiliés », puis « Actions » et « Affiliation ». Si tu souhaites être affilié(e) à plusieurs clubs, la FAQ conseille de contacter affiliations@ffr.fr pour connaître la procédure.",
+    "source": "https://ligueoccitanie.ffr.fr/faq/affiliation-et-licence/comment-faire-une-demande-daffiliation-en-tant-que-club",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-faire-une-demande-daffiliation-en-tant-que-club",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_formulaire_affiliation",
+    "question": "Comment remplir le formulaire d’affiliation ?",
+    "aliases": [
+      "Quels documents joindre à ma demande de licence ?",
+      "J’ai reçu un mail d’affiliation, que faire ?",
+      "Comment finaliser mon affiliation FFR ?"
+    ],
+    "keywords": [
+      "formulaire",
+      "affiliation",
+      "documents",
+      "email",
+      "certificat",
+      "licence"
+    ],
+    "answer": "La FAQ FFR décrit les étapes suivantes : ouvre le lien reçu par e-mail après la demande d’affiliation, connecte-toi à ton compte, puis retrouve le formulaire sur la page d’accueil. Renseigne tous les champs ; si un certificat vierge est demandé, fais-le compléter par le médecin. Télécharge les documents demandés dans les rubriques prévues, puis sauvegarde les informations. Le club transmet ensuite le dossier à la FFR. Tu reçois un e-mail de confirmation lorsque l’affiliation est traitée.",
+    "source": "https://liguesudpaca.ffr.fr/faq/affiliation-et-licence/comment-remplir-le-formulaire-daffiliation",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/affiliation-et-licence/comment-remplir-le-formulaire-daffiliation",
+    "extracted_category": "Affiliation et licence"
+  },
+  {
+    "id": "faq_ffr_beach_rugby_tour",
+    "question": "Comment fonctionne le Beach Rugby Tour ?",
+    "aliases": [
+      "Qu’est-ce que le Beach Rugby ?",
+      "Le Beach Rugby se joue à combien ?",
+      "Le Beach Rugby comporte-t-il des plaquages ?"
+    ],
+    "keywords": [
+      "beach rugby",
+      "sable",
+      "tour",
+      "5 contre 5",
+      "sans plaquage"
+    ],
+    "answer": "Le Beach Rugby Tour se joue sur le sable à 5 contre 5, sans plaquage. La FFR indique organiser un championnat de France et soutenir les initiatives de développement de cette pratique sur le littoral et ailleurs. Il s’agit d’un format événementiel distinct de la section Rugby à 5 du club.",
+    "source": "https://ligueoccitanie.ffr.fr/faq/jouer-au-rugby/comment-fonctionne-le-beach-rugby-tour-2",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/comment-fonctionne-le-beach-rugby-tour",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_ecole_rugby",
+    "question": "Qu’est-ce que l’école de rugby ?",
+    "aliases": [
+      "À quoi sert une école de rugby ?",
+      "Que fait-on dans une école de rugby ?",
+      "Quels âges en école de rugby ?"
+    ],
+    "keywords": [
+      "école de rugby",
+      "jeunes",
+      "enfants",
+      "M5",
+      "M6",
+      "M14",
+      "M15"
+    ],
+    "answer": "L’école de rugby a pour mission d’accueillir, d’encadrer et de faire jouer les jeunes joueurs et joueuses. Pour la saison FFR 2026–2027, les classes d’âge de rugby éducatif comprennent notamment M5 (baby rugby, avec 3 ans révolus au moment de la demande de licence), M6 (premiers pas), M8, M10, M12 et M14 pour les garçons, ainsi que les catégories féminines adaptées jusqu’à M15. Ces classes sont le cadre fédéral : elles ne garantissent pas que le club dispose d’une équipe ouverte dans chaque catégorie.",
+    "source": "https://liguenormandie.ffr.fr/faq/jouer-au-rugby/quest-ce-que-lecole-de-rugby ; https://api.www.ffr.fr/wp-content/uploads/2026/04/rg-2026-27-titre-ii.pdf",
+    "source_kind": "official_ffr_faq_and_2026_2027_regulations",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/quest-ce-que-lecole-de-rugby",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_charte_rugbyman",
+    "question": "Quelle est la charte du rugbyman ?",
+    "aliases": [
+      "Que contient la charte du jeune rugbyman ?",
+      "Quels sont les devoirs d’un jeune joueur ?",
+      "Quelles règles de vie pour le rugby ?"
+    ],
+    "keywords": [
+      "charte",
+      "rugbyman",
+      "jeune joueur",
+      "droits",
+      "devoirs",
+      "règles de vie"
+    ],
+    "answer": "La FAQ FFR présente la charte du rugbyman comme un document qui décrit les droits, les devoirs et les règles de vie à respecter par le jeune joueur.",
+    "source": "https://www.ffr.fr/faq/jouer-au-rugby/quelle-est-la-charte-du-rugbyman",
+    "source_kind": "official_ffr_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/quelle-est-la-charte-du-rugbyman",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_rugby5_regles",
+    "question": "Quelles sont les règles du rugby à cinq ?",
+    "aliases": [
+      "Comment joue-t-on au rugby à 5 ?",
+      "Le rugby à cinq autorise-t-il les plaquages ?",
+      "Combien de temps dure un match de rugby à 5 ?"
+    ],
+    "keywords": [
+      "rugby à 5",
+      "rugby cinq",
+      "5 contre 5",
+      "sans plaquage",
+      "terrain",
+      "touché"
+    ],
+    "answer": "Selon la FAQ FFR, le rugby à 5 se joue à 5 contre 5 sur un terrain dont les dimensions peuvent varier de 50 à 70 m de long et de 30 à 50 m de large. Une rencontre dure au maximum deux mi-temps de 5 à 10 minutes. Il n’y a pas de plaquage : lorsque le porteur est touché à deux mains, il pose immédiatement le ballon au sol à l’endroit du toucher, puis un partenaire le saisit pour remettre le jeu en route. Les modalités d’une séance de l’ASPTT peuvent avoir leurs propres consignes : confirme-les auprès du club.",
+    "source": "https://liguenormandie.ffr.fr/faq/jouer-au-rugby/quelles-sont-les-regles-du-rugby-a-cinq",
+    "source_kind": "official_ffr_regional_faq",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/quelles-sont-les-regles-du-rugby-a-cinq",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_toucher_2_secondes",
+    "question": "Quelles sont les règles du rugby en toucher 2 secondes ?",
+    "aliases": [
+      "Comment fonctionne le toucher plus deux secondes ?",
+      "Que doit faire le joueur touché ?",
+      "Toucher deux secondes rugby règle"
+    ],
+    "keywords": [
+      "toucher 2 secondes",
+      "touché + 2 secondes",
+      "sans plaquage",
+      "passe",
+      "deux secondes"
+    ],
+    "answer": "Le toucher + 2 secondes est une forme de jeu sans plaquage. Lorsqu’un adversaire touche le porteur du ballon à deux mains, celui-ci dispose de 2 secondes pour effectuer une passe. Si la passe n’est pas réalisée dans ce délai, le ballon est rendu à l’adversaire. La FFR inclut encore cette forme de jeu dans son cadre des écoles de rugby 2026–2027 ; les modalités peuvent varier selon la catégorie et la période de la saison.",
+    "source": "https://www.ffr.fr/faq/jouer-au-rugby/quelles-sont-les-regles-du-rugby-en-toucher-2-secondes ; https://formation.ffr.fr/",
+    "source_kind": "official_ffr_faq_and_2026_2027_edr_guidance",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/quelles-sont-les-regles-du-rugby-en-toucher-2-secondes",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_reglement_ecole_rugby",
+    "question": "Quel est le règlement de l’école de rugby ?",
+    "aliases": [
+      "Quelles règles pour les enfants en école de rugby ?",
+      "Les règles sont-elles identiques pour tous les âges ?",
+      "Comment évoluent les formes de jeu ?"
+    ],
+    "keywords": [
+      "règlement",
+      "école de rugby",
+      "catégorie",
+      "âge",
+      "forme de jeu",
+      "FFR"
+    ],
+    "answer": "À l’école de rugby, les formes de jeu sont adaptées à l’âge : le nombre de joueurs, les dimensions du terrain, le temps de jeu et les règles évoluent au fil de la formation. La FFR publie un calendrier et des fiches de règles par catégorie et par période de la saison. Pour 2026–2027, le cahier fédéral prévoit plusieurs évolutions des formes de jeu et des conditions d’entraînement entre catégories proches. Il faut donc consulter le document de la saison concernée plutôt qu’appliquer une règle unique à tous les âges.",
+    "source": "https://ligueoccitanie.ffr.fr/faq/jouer-au-rugby/quel-est-le-reglement-de-lecole-de-rugby ; https://api.www.ffr.fr/wp-content/uploads/2026/10/cahier-des-edr-2026-2027.pdf",
+    "source_kind": "official_ffr_regional_faq_and_2026_2027_edr_guide",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/jouer-au-rugby/quel-est-le-reglement-de-lecole-de-rugby",
+    "extracted_category": "Jouer au rugby"
+  },
+  {
+    "id": "faq_ffr_passage_force",
+    "question": "Quelle est la règle du passage en force au rugby ?",
+    "aliases": [
+      "Un joueur peut-il percuter un joueur arrêté ?",
+      "Est-il interdit de percuter un adversaire immobile ?"
+    ],
+    "keywords": [
+      "passage en force",
+      "percuter",
+      "joueur arrêté",
+      "bienjoué",
+      "expérimentation"
+    ],
+    "answer": "Attention : la page FFR liée à cette question décrit une expérimentation lancée dans le cadre du programme #BienJoué pendant la saison 2018–2019. Elle ne suffit pas à établir que cette consigne constitue une règle générale en vigueur aujourd’hui. Pour connaître l’interprétation réglementaire actuelle, réfère-toi aux Lois du Jeu et aux dispositions FFR de la saison en cours, ou demande à un arbitre.",
+    "source": "https://formation.ffr.fr/article/lancement-du-grand-test-de-la-regle-du-passage-en-force ; https://www.ffr.fr/ffr/publications-officielles/regles-du-rugby",
+    "source_kind": "historical_ffr_experiment_not_current_rule",
+    "verification_status": "historical_caveat",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/quelle-est-la-regle-du-passage-en-force-au-rugby",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_feuille_match",
+    "question": "Comment obtenir feuille de match rugby ?",
+    "aliases": [
+      "Où télécharger une feuille de match ?",
+      "Où trouver une feuille de match vierge ?",
+      "Feuille de match FFR documents"
+    ],
+    "keywords": [
+      "feuille de match",
+      "Ovale 2.0",
+      "documents",
+      "télécharger",
+      "FFR",
+      "2026 2027"
+    ],
+    "answer": "L’ancienne FAQ FFR indique que les feuilles de match vierges sont accessibles dans la partie « Documents » d’Oval-e 2.0. Pour la saison 2026–2027, la Ligue Île-de-France publie aussi des documents spécifiques, notamment des feuilles de match pour les compétitions fédérales et régionales à XV et à X. L’accès et le document à utiliser dépendent de la compétition et des droits du compte. Consulte la page Documents utiles de la Ligue Île-de-France ou le responsable administratif de ton club.",
+    "source": "https://ligueidf.ffr.fr/gerer-club/sportif/documentsutiles-2 ; https://www.liguebretagne.ffr.fr/faq/regles-des-competitions/comment-obtenir-feuille-de-match-rugby",
+    "source_kind": "official_ile_de_france_rugby_documents_2026_2027",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/comment-obtenir-feuille-de-match-rugby",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_competitions_territoriales",
+    "question": "Quelles sont les compétitions territoriales au rugby ?",
+    "aliases": [
+      "Quelles sont les divisions régionales du rugby ?",
+      "Quelle est la hiérarchie des compétitions régionales ?",
+      "Quelles séries territoriales existent ?"
+    ],
+    "keywords": [
+      "territorial",
+      "régionale",
+      "R1",
+      "R2",
+      "R3",
+      "division",
+      "compétition"
+    ],
+    "answer": "La liste parfois recopiée dans les anciennes FAQ (4e série, 3e série, 2e série, 1re série, Promotion Honneur, etc.) est une nomenclature ancienne : ne l’utilise pas comme liste actuelle. En 2026–2027, les compétitions régionales sont organisées par les ligues et varient selon l’âge, le genre et la forme de jeu ; les niveaux régionaux R1, R2 et R3 sont notamment utilisés. Pour l’Île-de-France, consulte les règlements et calendriers publiés par la Ligue régionale.",
+    "source": "https://ligueidf.ffr.fr/ ; https://monclubhouse.ffr.fr/actualites/competitions-federales-les-poules-pour-la-saison-2026-2027",
+    "source_kind": "official_ffr_2026_2027_competition_publications",
+    "verification_status": "updated_2026_2027_with_scope_caveat",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/quelles-sont-les-competitions-territoriales-au-rugby",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_competitions_espoirs",
+    "question": "Quelles sont les compétitions espoirs au rugby ?",
+    "aliases": [
+      "Quelles divisions pour les Espoirs ?",
+      "Quelles équipes jouent en Espoirs ?",
+      "Compétitions jeunes adultes FFR"
+    ],
+    "keywords": [
+      "espoirs",
+      "Reichel",
+      "fédéraux",
+      "nationaux",
+      "compétitions 2026 2027"
+    ],
+    "answer": "Pour la saison 2026–2027, la FFR publie notamment les compétitions suivantes : Reichel Espoirs Élite – Trophée Medhi Narjissi, Reichel Espoirs Accession, Espoirs Nationaux et Espoirs Fédéraux. Les conditions de participation et les poules dépendent du règlement et du niveau de la compétition.",
+    "source": "https://monclubhouse.ffr.fr/actualites/competitions-federales-les-poules-pour-la-saison-2026-2027",
+    "source_kind": "official_ffr_2026_2027_competition_publications",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/quelles-sont-les-competitions-espoirs-au-rugby",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_pierre_gaudermen",
+    "question": "Qui est Pierre Gaudermen ?",
+    "aliases": [
+      "Qui était Pierre Gaudermen ?",
+      "Pourquoi la compétition Gaudermen porte-t-elle ce nom ?"
+    ],
+    "keywords": [
+      "Pierre Gaudermen",
+      "histoire rugby",
+      "Stade Français",
+      "Racing",
+      "aviron"
+    ],
+    "answer": "D’après la biographie publiée dans la FAQ FFR, Pierre Gaudermen est né à Paris le 20 octobre 1882. Il a joué troisième ligne centre au Stade Français, avec lequel il fut champion de France en 1903 et finaliste en 1904, puis au Racing Club de France. Il a connu une sélection en équipe de France en 1906 et a également participé aux Jeux olympiques de Stockholm en aviron en 1912. Aviateur pendant la Première Guerre mondiale, il est ensuite devenu dirigeant de la FFR. Il est mort à Paris le 18 décembre 1948.",
+    "source": "https://www.liguebretagne.ffr.fr/faq/regles-des-competitions/qui-est-pierre-gaudermen",
+    "source_kind": "official_ffr_faq_biography",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/qui-est-pierre-gaudermen",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_championnat_amateur",
+    "question": "Comment fonctionne le championnat amateur ?",
+    "aliases": [
+      "Quelles sont les catégories du championnat amateur ?",
+      "Comment sont réparties les compétitions amateurs ?",
+      "Quelles compétitions pour les clubs amateurs ?"
+    ],
+    "keywords": [
+      "championnat amateur",
+      "masculins",
+      "féminins",
+      "jeunes",
+      "espoirs",
+      "compétition"
+    ],
+    "answer": "La FAQ FFR présente quatre grands ensembles : compétitions masculines, féminines, jeunes et espoirs. Chaque ensemble est ensuite réparti en plusieurs catégories d’âge et niveaux. Les formats, poules et règles de montée ou de descente sont précisés dans les règlements et livrets de compétitions de la saison concernée.",
+    "source": "https://www.ffr.fr/faq/regles-des-competitions/comment-fonctionne-le-championnat-amateur ; https://monclubhouse.ffr.fr/actualites/competitions-federales-les-poules-pour-la-saison-2026-2027",
+    "source_kind": "official_ffr_faq_and_2026_2027_competition_publications",
+    "verification_status": "verified_with_season_caveat",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/comment-fonctionne-le-championnat-amateur",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_crabos",
+    "question": "Qui sont les Crabos?",
+    "aliases": [
+      "Que signifie Elite Crabos ?",
+      "Catégorie Crabos rugby âge"
+    ],
+    "keywords": [
+      "Crabos",
+      "élite",
+      "moins de 18 ans",
+      "jeunes",
+      "compétition"
+    ],
+    "answer": "La FAQ FFR décrit les Élite Crabos comme une compétition de haut niveau amateur destinée aux joueurs de moins de 18 ans. La FFR maintient une compétition Élite Crabos dans sa liste des compétitions fédérales 2026–2027.",
+    "source": "https://www.liguebretagne.ffr.fr/faq/regles-des-competitions/qui-sont-les-crabos ; https://monclubhouse.ffr.fr/actualites/competitions-federales-les-poules-pour-la-saison-2026-2027",
+    "source_kind": "official_ffr_faq_and_2026_2027_competition_publications",
+    "verification_status": "verified_2026_2027",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/qui-sont-les-crabos",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_rene_crabos",
+    "question": "Qui est René Crabos ?",
+    "aliases": [
+      "Qui était René Crabos ?",
+      "Quel est le lien entre René Crabos et le rugby français ?"
+    ],
+    "keywords": [
+      "René Crabos",
+      "histoire rugby",
+      "Racing",
+      "président FFR"
+    ],
+    "answer": "Selon la biographie publiée dans la FAQ FFR, René Crabos est né le 7 février 1899 à Saint-Sever, dans les Landes. Il a été capitaine du Racing Club de France, puis manager de l’équipe de France lors des tournées en Argentine de 1949, 1954 et 1960. Il a présidé la FFR de 1952 à 1962 et est décédé à Saint-Sever le 17 juin 1964.",
+    "source": "https://liguenormandie.ffr.fr/faq/regles-des-competitions/qui-est-rene-crabos",
+    "source_kind": "official_ffr_faq_biography",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/qui-est-rene-crabos",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_cadets",
+    "question": "Qui sont les cadets ?",
+    "aliases": [
+      "Quel âge ont les cadets au rugby ?",
+      "Cadets correspond à quelle catégorie ?",
+      "Qu’est-ce que la catégorie M16 ?"
+    ],
+    "keywords": [
+      "cadets",
+      "M16",
+      "moins de 16 ans",
+      "juniors",
+      "U16"
+    ],
+    "answer": "La FAQ FFR présente les cadets comme les joueurs de moins de 16 ans (M16). La FFR distingue plusieurs compétitions et niveaux pour cette classe d’âge, notamment Élite Alamercery, National moins de 16 ans et des compétitions régionales. Le nom de l’équipe et l’affectation exacte dépendent de l’année de naissance et du règlement applicable à la saison.",
+    "source": "https://www.ffr.fr/faq/regles-des-competitions/qui-sont-les-cadets ; https://api.www.ffr.fr/wp-content/uploads/2026/04/rg-2026-27-titre-ii.pdf",
+    "source_kind": "official_ffr_faq_and_2026_2027_regulations",
+    "verification_status": "verified_with_season_caveat",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/qui-sont-les-cadets",
+    "extracted_category": "Règles des compétitions"
+  },
+  {
+    "id": "faq_ffr_pierre_alamercery",
+    "question": "Qui est Pierre Alamercery ?",
+    "aliases": [
+      "Qui était Pierre Alamercery ?",
+      "Pourquoi une compétition porte-t-elle le nom Alamercery ?"
+    ],
+    "keywords": [
+      "Pierre Alamercery",
+      "histoire rugby",
+      "FFR",
+      "Lyonnais"
+    ],
+    "answer": "La FAQ FFR présente Pierre Alamercery comme un ancien vice-président de la Fédération et président de la Commission des Épreuves Fédérales. Il a également présidé le Comité territorial du Lyonnais de 1968 à 1985.",
+    "source": "https://www.ffr.fr/faq/regles-des-competitions/qui-est-pierre-alamercery",
+    "source_kind": "official_ffr_faq_biography",
+    "verification_status": "verified",
+    "type": "faq",
+    "category": "FAQ officielle FFR",
+    "verification_date": "2026-12-02",
+    "extracted_from": "https://aspttgrandparis.ffr.fr/faq/regles-des-competitions/qui-est-pierre-alamercery",
+    "extracted_category": "Règles des compétitions"
+  }
+]

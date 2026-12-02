@@ -1,0 +1,36 @@
+# Chatbot ASPTT Grand Paris Rugby — version finale
+
+## Contenu
+- `assistant_asptt_rugby.py` : application Streamlit du chatbot.
+- `base_connaissances_asptt_rugby.json` : base de connaissances consolidée, **74 fiches FAQ** (50 fiches club + 24 FAQ fédérales ajoutées et contrôlées).
+- `logo_asptt_rugby.png` : visuel provisoire à remplacer par le logo officiel du club.
+- `requirements.txt` : dépendances Python.
+- `faq_site_officielle.json` : fichier facultatif conservé pour compatibilité (vide, les FAQ vérifiées sont déjà dans la base principale).
+- `VERIFICATION_FAQ_FFR.md` : synthèse des vérifications et des réserves.
+- `SOURCES_ET_LIMITES.txt` : limites de la connaissance locale du club.
+
+## Installation locale
+1. Décompresse l’archive dans un dossier.
+2. Ouvre un terminal dans ce dossier.
+3. Installe les dépendances :
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Lance l’application :
+   ```bash
+   streamlit run assistant_asptt_rugby.py
+   ```
+
+## Déploiement Streamlit Community Cloud
+1. Crée un dépôt GitHub et ajoute les fichiers de ce dossier à la racine.
+2. Dans Streamlit Community Cloud, crée une application dont le fichier principal est `assistant_asptt_rugby.py`.
+3. Pour activer les réponses conversationnelles, ajoute un secret `GOOGLE_API_KEY` dans les paramètres de l’application. Sans clé, les réponses FAQ directes et la recherche sémantique restent disponibles ; la génération conversationnelle Gemini est désactivée.
+4. Tu peux conserver le modèle par défaut `gemini-2.5-flash` ou définir `GEMINI_MODEL` dans les variables d’environnement.
+
+## Logo
+Le fichier fourni est un **emplacement provisoire** (il porte la mention « À REMPLACER »). Remplace-le par un fichier PNG du véritable logo du club, en conservant exactement le nom `logo_asptt_rugby.png`. Le logo affiché dans l’interface et dans les avatars de l’assistant sera alors remplacé automatiquement.
+
+## Fiabilité
+- Les informations propres au club (horaires, lieux, tarifs, équipes ouvertes et capacité d’accueil) ne sont pas garanties pour la saison 2026–2027 : le chatbot invite à les faire confirmer par le club.
+- Les FAQ fédérales sont attribuées à leur source et les éléments historiques ou saisonniers sont accompagnés d’une réserve.
+- Le chatbot ne réalise aucune inscription, réservation ou vérification de disponibilité.
